@@ -1,0 +1,6 @@
+@HolidayLeaveSalaryApi_HostAddress = http://localhost:5013
+
+GET {{HolidayLeaveSalaryApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
